@@ -1,0 +1,9 @@
+.gradle/
+build/
+logs/
+data/
+*.class
+*.log
+.idea/
+*.iml
+src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java.backup_before_subflow_fix
